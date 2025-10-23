@@ -1,1 +1,3 @@
 # Podcast Editing Services
+
+Smart contract system that enables podcast producers to manage their entire production workflow on the blockchain. Episodes start with raw audio file hashes and progress through enhancement applications, edited audio updates, show notes creation, and final distribution. Each episode tracks its editing status and publication state, while a separate enhancements map records specific audio processing techniques applied with their parameters. Producers maintain full control over their episodes through principal validation. The contract uses optional types for fields that are populated during the production pipeline, making it easy to track which stages are complete.
